@@ -9,7 +9,7 @@ This repository focuses on releasing the open-source dataset files derived from 
 
 ## Download
 
-The dataset files can be downloaded from Baidu netdisk: https://pan.baidu.com/s/1ewuwZIvNoXwLXnPhzEEcDA?pwd=m9ii
+The dataset files can be downloaded from Baidu netdisk: https://pan.baidu.com/s/1joySllmIjmmPMiyR4cbnhA?pwd=vvjq
 
 After downloading, the released dataset should contain:
 
