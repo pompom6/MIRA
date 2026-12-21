@@ -19,7 +19,6 @@ MIRA-data/
   validation.csv
   test.csv
   images/
-  selection_manifest.json
 ```
 
 The local release directory used to prepare this README is `MIRA-data/`. It contains 184,479 image files and is approximately 9.9 GB.
@@ -69,26 +68,6 @@ Example `vqa_json` structure:
   "single_choice": [],
   "multiple_choice": []
 }
-```
-
-## Quick Start
-
-```python
-import json
-from pathlib import Path
-import pandas as pd
-
-data_dir = Path("MIRA-data")
-df = pd.read_csv(data_dir / "train.csv")
-row = df.iloc[0]
-
-image_path = data_dir / row["image_path"]
-caption = row["caption"]
-vqa = json.loads(row["vqa_json"])
-
-print(image_path)
-print(caption)
-print(vqa.keys())
 ```
 
 
